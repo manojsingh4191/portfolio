@@ -1,0 +1,239 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    color: rgb(255, 255, 255);
+    scrollbar-width: none;
+    /* font-family: 'Courier New', Courier, monospace; */
+    font-family: "Poppins", sans-serif;
+    /* font-weight: 500; */
+    font-weight: 100;
+    font-style: normal;
+}
+
+.glass {
+    /* background: rgba(255, 255, 255, 0.15); */
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(13px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+}
+
+body {
+    background-image: url(assets\bg.jpg);
+    background-size: cover;
+    max-height: fit-content;
+}
+
+.App {
+    padding-top: 20px;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* nav--------------------------------------------------------------------------------------------------------> */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.navbar-container {
+    padding: 5px;
+    margin: 0 200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    border-radius: 50px;
+}
+
+.nav-menu {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    list-style: none;
+}
+
+.navbar-logo_img {
+    height: 70px;
+    float: left;
+    border-radius: 50%;
+}
+
+.nav-item a {
+    transition: all ease 500ms;
+
+}
+
+.nav-item a:hover {
+    font-size: larger;
+    font-weight: 600;
+}
+
+/* body-------------------------------------------------------------------------------------------> */
+
+.body-container {
+    margin: 0px 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 200px;
+}
+
+.hero_boss {
+    margin-top: 50px;
+    padding: 0 40px;
+    height: 500px;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.adam {
+    width: 50%;
+}
+
+.image {
+    height: max-content;
+    float: right;
+}
+
+.image img {
+    height: 500px;
+    transition: all ease 1s;
+}
+
+.hero_boss:hover .image img {
+    scale: 1.2;
+    padding-top: 200px;
+}
+
+.hero,
+.about {
+    display: flex;
+    flex-direction: column;
+    gap: normal;
+}
+
+.glass_button {
+    height: 40px;
+    width: 100px;
+    margin-top: 10px;
+    border-radius: 50px;
+    background: #00000000;
+    transition: all ease 500ms;
+}
+
+.glass_button:hover {
+    scale: 1.2;
+    font-weight: 500;
+    /* box-shadow:3px 3px rgb(180, 179, 179),-0.3em 0 0.4em rgba(165, 0, 171, 0.879); */
+    box-shadow: 1px 1px 2px rgb(255, 0, 0), 0 0 1em rgba(165, 0, 171, 0.879), 0 0 0.2em purple;
+    text-shadow: 1px 1px 2px rgb(255, 0, 0), 0 0 1em rgba(165, 0, 171, 0.879), 0 0 0.2em purple;
+}
+
+.hero h1,
+.about h2 {
+    transition: all ease 1s;
+}
+
+.hero_boss:hover .adam .hero h1,
+.hero_boss:hover .adam .about h2 {
+    font-weight: 500;
+    font-size: 50px;
+    text-shadow: 1px 1px 2px red, 0 0 1em rgba(165, 0, 171, 0.879), 0 0 0.2em purple;
+}
+
+/* skil---------------------------------------------------------------------------> */
+
+.skills {
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    border-radius: 50px;
+    /* height: 140vh; */
+}
+
+.skills h2 {
+    font-size: xx-large;
+    font-weight: 500;
+}
+
+.skills-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    /* flex-wrap: wrap; */
+
+}
+
+.box {
+    width: 70vw;
+}
+
+.box-1 {
+    display: flex;
+    justify-content: left;
+}
+
+.box-2 {
+    display: flex;
+    justify-content: center;
+}
+
+.box-3 {
+    display: flex;
+    justify-content: right;
+}
+
+.skill-card {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+    border-radius: 50px;
+    height: 300px;
+    width: 600px;
+    transition: all ease 1s;
+}
+
+.skill-card:hover {
+    width: 70vw;
+    background: rgba(255, 255, 255, 0.078);
+    border-radius: 20px;
+}
+
+.icon {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.icon img {
+    height: 96px;
+    transition: all ease 1s;
+}
+
+.skill-card h3 {
+    font-size: 30px;
+    transition: all ease 1s;
+}
+
+.skill-card:hover h3,
+.skill-card:hover .icon img {
+    height: 150px;
+    font-weight: 600;
+    font-size: 100px;
+}
